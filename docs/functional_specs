@@ -1,0 +1,11 @@
+GOAL: I want to make a program that can read infromation about a city such as it's watershed, concrete coverage, current river height, and expected rainfall 
+      to predict if the river will flood to a dangerous level. 
+
+Learning Goals: I hope to learn about a more efficent way of storing associated data sets, storing them, editing them, and then reading from them. 
+
+List of Features: The user should be able to add new citys and their relevant data so their watershed area concrete coverage % the current river height and 
+                  and expected rainfall, update all that infromation if needed, list all stored citys, and then run the program on a certain city with
+                  the current predicted amount of rainfall. 
+
+                  To do this when the program is run I will offer an options menu in the terminal which the user can interact with to carry out these functions. 
+
