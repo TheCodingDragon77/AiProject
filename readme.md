@@ -1,1 +1,0 @@
-I plan with this project to take in a couple pieces of data to try to predict if a certain amount of rainfall will cause a river in any inputted city to flood.
