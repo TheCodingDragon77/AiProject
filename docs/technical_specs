@@ -1,0 +1,6 @@
+Data structure: I will use a vector full of structs, the structs will each represent a city and its infromation, this will make it easy to store and organize
+                the infromation and then edit it as needed. 
+
+I acknolwedge that the program will be done in C++
+I acknolwedge to using the google test framework
+I acknolwedge to keeping my generated and edited code clean
